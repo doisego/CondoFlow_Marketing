@@ -1,0 +1,14 @@
+Vídeo 1, morador (cerca de 70 s): login, início, avisos com documentos da assembleia, reserva da churrasqueira, vaga de visitante com placa, visitante com código, solicitação com fotos, financeiro, encomendas, notificações e tela final.
+Vídeo 2, síndico e administrador (cerca de 70 s): painel com semáforo e indicadores clicáveis, manutenção, publicar aviso com assembleia, documentos das assembleias, aprovar reservas, financeiro, gestão de contratos e multas, relatórios CSV e auditoria, módulos por condomínio e tela final.
+
+Cada cena tem título e legenda de venda ao lado, com um toque dourado simulando o dedo. Os botões permitem pausar, voltar, avançar, reiniciar e abrir em tela cheia.
+
+Para virar arquivo MP4: abra a página no computador, clique em Tela cheia e grave com o Windows (Win+G, depois gravar). Grave um vídeo por vez, trocando pela aba no topo. Se quiser narração, a legenda de cada cena serve de roteiro.
+
+Limitações
+
+Telas recriadas: as telas são recriações fiéis ao seu layout (cores, menus, barra inferior e nomes dos módulos), não capturas do app rodando. Se preferir telas reais, posso trocar por prints do seu app.
+Dados fictícios: valores, nomes e datas são exemplos, como "R$ 680,00" e "Residencial Boa Vista".
+Sem pagamento online: coloquei "Copiar linha digitável" no lugar do "Pagar agora" da imagem de referência, porque o app só faz baixa manual. Assim a venda não promete algo que ainda não existe.
+Não testado: conferi só a sintaxe do código. Não vi a página renderizada, então abra e me diga se algum texto sobrar ou ficar cortado.
+Logo: usei o logo_icone.png que você enviou.
